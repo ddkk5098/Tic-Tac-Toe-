@@ -1,0 +1,30 @@
+Screen{
+    layout: grid;
+    grid-size: 3 7;
+    grid-rows: 30%;
+    grid-columns: 15%;
+    align: center middle;
+}
+#Display{
+    color: red;
+    content-align: center middle;
+    box-sizing: border-box;
+    column-span: 3;
+    margin: 4 0 0 0;
+    border: heavy gray;
+    text-style: bold;
+    width: 100%;
+
+}
+Button{
+    color: white;
+    border: solid grey;
+    padding: 2;
+}
+Label{
+    width: 100%;
+}
+#quit, #reset{
+    width: 100%;
+    column-span: 3;
+}
